@@ -77,6 +77,3 @@ Run the dashboard command from the main project folder.
 
 Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Plotly, Streamlit, Jupyter Notebook.
 
-## Note
-
-The data is dummy data created for learning, so the numbers are not from a real business.
